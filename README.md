@@ -13,7 +13,7 @@ This tool provides you the ability to create highlighted code block for Microsof
 ### Try it now!
 
 - [Code Paste on Tony's Studio](https://codepaste.top/)
-- [Code Paste on GitHub Page](https://lord-turmoil.github.io/CodePaste/)
+- [Code Paste on GitHub Page](https://lantasmatic.github.io/CodePaste/)
 
 ---
 
